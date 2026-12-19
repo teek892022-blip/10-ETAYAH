@@ -1,0 +1,3 @@
+PASS original evaluator parity + exhaustive worst one-ply: 64 positions
+PASS exhaustive normal opponent reply: 12 positions
+PASS literal reverse mode

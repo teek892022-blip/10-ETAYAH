@@ -1,0 +1,27 @@
+id name 10-ETAYAH
+id author ETAYAH Project
+option name MaxThinkMs type spin default 10000 min 10 max 600000
+option name DepthLimit type spin default 3 min 1 max 8
+option name Mode type combo default Worst var Worst var Reverse
+usiok
+readyok
+info depth 1 time 2 nodes 30 nps 15000 score cp -54 pv 4i3h
+info string reverse-score 54
+info depth 2 time 17 nodes 960 nps 56471 score cp -78 pv 4i3h
+info string reverse-score 78
+info depth 3 time 40 nodes 3132 nps 78300 score cp -43 pv 4i3h
+info string reverse-score 43
+bestmove 4i3h
+info depth 1 time 1 nodes 30 nps 30000 score cp -83 pv 6a7b
+info string reverse-score 83
+info depth 2 time 6 nodes 1170 nps 195000 score cp -1870 pv 3c3d
+info string reverse-score 1870
+info depth 3 time 23 nodes 3861 nps 167870 score cp -276 pv 4c4d
+info string reverse-score 276
+bestmove 4c4d
+info depth 1 time 2 nodes 30 nps 15000 score cp -54 pv 4i3h
+info string reverse-score 54
+info depth 2 time 5 nodes 960 nps 192000 score cp -78 pv 4i3h
+info string reverse-score 78
+bestmove 4i3h
+PASS USI

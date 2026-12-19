@@ -1,0 +1,620 @@
+[
+  {
+    "game": 0,
+    "etayah": "black",
+    "winner": "HAYATE",
+    "reason": "mate",
+    "ply": 20,
+    "moves": [
+      "4i3h",
+      "6a5b",
+      "9i9h",
+      "5a4b",
+      "8h9i",
+      "3a3b",
+      "6g6f",
+      "3c3d",
+      "5g5f",
+      "2b6f",
+      "7g7f",
+      "6f9i+",
+      "7i8h",
+      "9i8h",
+      "6i7h",
+      "8h7h",
+      "8i7g",
+      "7h7g",
+      "5i6i",
+      "G*6h"
+    ],
+    "log": [
+      {
+        "u": "4i3h",
+        "engine": "ETAYAH",
+        "score": -43,
+        "depth": 3
+      },
+      {
+        "u": "6a5b",
+        "engine": "HAYATE",
+        "score": 51,
+        "depth": 5
+      },
+      {
+        "u": "9i9h",
+        "engine": "ETAYAH",
+        "score": -112,
+        "depth": 3
+      },
+      {
+        "u": "5a4b",
+        "engine": "HAYATE",
+        "score": 94,
+        "depth": 5
+      },
+      {
+        "u": "8h9i",
+        "engine": "ETAYAH",
+        "score": -169,
+        "depth": 3
+      },
+      {
+        "u": "3a3b",
+        "engine": "HAYATE",
+        "score": 134,
+        "depth": 5
+      },
+      {
+        "u": "6g6f",
+        "engine": "ETAYAH",
+        "score": -218,
+        "depth": 3
+      },
+      {
+        "u": "3c3d",
+        "engine": "HAYATE",
+        "score": 201,
+        "depth": 5
+      },
+      {
+        "u": "5g5f",
+        "engine": "ETAYAH",
+        "score": -478,
+        "depth": 3
+      },
+      {
+        "u": "2b6f",
+        "engine": "HAYATE",
+        "score": 463,
+        "depth": 5
+      },
+      {
+        "u": "7g7f",
+        "engine": "ETAYAH",
+        "score": -2701,
+        "depth": 3
+      },
+      {
+        "u": "6f9i+",
+        "engine": "HAYATE",
+        "score": 3190,
+        "depth": 5
+      },
+      {
+        "u": "7i8h",
+        "engine": "ETAYAH",
+        "score": -3744,
+        "depth": 2
+      },
+      {
+        "u": "9i8h",
+        "engine": "HAYATE",
+        "score": 4359,
+        "depth": 4
+      },
+      {
+        "u": "6i7h",
+        "engine": "ETAYAH",
+        "score": -5138,
+        "depth": 2
+      },
+      {
+        "u": "8h7h",
+        "engine": "HAYATE",
+        "score": 5579,
+        "depth": 3
+      },
+      {
+        "u": "8i7g",
+        "engine": "ETAYAH",
+        "score": -5782,
+        "depth": 2
+      },
+      {
+        "u": "7h7g",
+        "engine": "HAYATE",
+        "score": 6357,
+        "depth": 2
+      },
+      {
+        "u": "5i6i",
+        "engine": "ETAYAH",
+        "score": -29998,
+        "depth": 2
+      },
+      {
+        "u": "G*6h",
+        "engine": "HAYATE",
+        "score": 29999,
+        "depth": 1
+      }
+    ]
+  },
+  {
+    "game": 1,
+    "etayah": "white",
+    "winner": "HAYATE",
+    "reason": "mate",
+    "ply": 21,
+    "moves": [
+      "5i6h",
+      "6a7b",
+      "7i7h",
+      "1a1b",
+      "4i5h",
+      "2b1a",
+      "3i4h",
+      "4c4d",
+      "7g7f",
+      "5c5d",
+      "8h4d",
+      "3c3d",
+      "4d1a+",
+      "3a2b",
+      "1a2b",
+      "4a3b",
+      "2b3b",
+      "2a3c",
+      "3b3c",
+      "5a4a",
+      "G*4b"
+    ],
+    "log": [
+      {
+        "u": "5i6h",
+        "engine": "HAYATE",
+        "score": 31,
+        "depth": 5
+      },
+      {
+        "u": "6a7b",
+        "engine": "ETAYAH",
+        "score": -108,
+        "depth": 3
+      },
+      {
+        "u": "7i7h",
+        "engine": "HAYATE",
+        "score": 90,
+        "depth": 5
+      },
+      {
+        "u": "1a1b",
+        "engine": "ETAYAH",
+        "score": -158,
+        "depth": 3
+      },
+      {
+        "u": "4i5h",
+        "engine": "HAYATE",
+        "score": 123,
+        "depth": 5
+      },
+      {
+        "u": "2b1a",
+        "engine": "ETAYAH",
+        "score": -208,
+        "depth": 3
+      },
+      {
+        "u": "3i4h",
+        "engine": "HAYATE",
+        "score": 170,
+        "depth": 5
+      },
+      {
+        "u": "4c4d",
+        "engine": "ETAYAH",
+        "score": -257,
+        "depth": 3
+      },
+      {
+        "u": "7g7f",
+        "engine": "HAYATE",
+        "score": 227,
+        "depth": 5
+      },
+      {
+        "u": "5c5d",
+        "engine": "ETAYAH",
+        "score": -517,
+        "depth": 3
+      },
+      {
+        "u": "8h4d",
+        "engine": "HAYATE",
+        "score": 476,
+        "depth": 5
+      },
+      {
+        "u": "3c3d",
+        "engine": "ETAYAH",
+        "score": -2740,
+        "depth": 3
+      },
+      {
+        "u": "4d1a+",
+        "engine": "HAYATE",
+        "score": 3229,
+        "depth": 5
+      },
+      {
+        "u": "3a2b",
+        "engine": "ETAYAH",
+        "score": -3783,
+        "depth": 2
+      },
+      {
+        "u": "1a2b",
+        "engine": "HAYATE",
+        "score": 4383,
+        "depth": 3
+      },
+      {
+        "u": "4a3b",
+        "engine": "ETAYAH",
+        "score": -5177,
+        "depth": 2
+      },
+      {
+        "u": "2b3b",
+        "engine": "HAYATE",
+        "score": 5618,
+        "depth": 3
+      },
+      {
+        "u": "2a3c",
+        "engine": "ETAYAH",
+        "score": -5821,
+        "depth": 2
+      },
+      {
+        "u": "3b3c",
+        "engine": "HAYATE",
+        "score": 6396,
+        "depth": 2
+      },
+      {
+        "u": "5a4a",
+        "engine": "ETAYAH",
+        "score": -29998,
+        "depth": 2
+      },
+      {
+        "u": "G*4b",
+        "engine": "HAYATE",
+        "score": 29999,
+        "depth": 1
+      }
+    ]
+  },
+  {
+    "game": 2,
+    "etayah": "black",
+    "winner": "HAYATE",
+    "reason": "mate",
+    "ply": 20,
+    "moves": [
+      "4i3h",
+      "6a5b",
+      "9i9h",
+      "5a4b",
+      "8h9i",
+      "3a3b",
+      "6g6f",
+      "3c3d",
+      "5g5f",
+      "2b6f",
+      "7g7f",
+      "6f9i+",
+      "7i8h",
+      "9i8h",
+      "6i7h",
+      "8h7h",
+      "8i7g",
+      "7h7g",
+      "5i6i",
+      "G*6h"
+    ],
+    "log": [
+      {
+        "u": "4i3h",
+        "engine": "ETAYAH",
+        "score": -43,
+        "depth": 3
+      },
+      {
+        "u": "6a5b",
+        "engine": "HAYATE",
+        "score": 51,
+        "depth": 5
+      },
+      {
+        "u": "9i9h",
+        "engine": "ETAYAH",
+        "score": -112,
+        "depth": 3
+      },
+      {
+        "u": "5a4b",
+        "engine": "HAYATE",
+        "score": 94,
+        "depth": 5
+      },
+      {
+        "u": "8h9i",
+        "engine": "ETAYAH",
+        "score": -169,
+        "depth": 3
+      },
+      {
+        "u": "3a3b",
+        "engine": "HAYATE",
+        "score": 134,
+        "depth": 5
+      },
+      {
+        "u": "6g6f",
+        "engine": "ETAYAH",
+        "score": -218,
+        "depth": 3
+      },
+      {
+        "u": "3c3d",
+        "engine": "HAYATE",
+        "score": 201,
+        "depth": 5
+      },
+      {
+        "u": "5g5f",
+        "engine": "ETAYAH",
+        "score": -478,
+        "depth": 3
+      },
+      {
+        "u": "2b6f",
+        "engine": "HAYATE",
+        "score": 463,
+        "depth": 5
+      },
+      {
+        "u": "7g7f",
+        "engine": "ETAYAH",
+        "score": -2701,
+        "depth": 3
+      },
+      {
+        "u": "6f9i+",
+        "engine": "HAYATE",
+        "score": 3190,
+        "depth": 5
+      },
+      {
+        "u": "7i8h",
+        "engine": "ETAYAH",
+        "score": -3744,
+        "depth": 2
+      },
+      {
+        "u": "9i8h",
+        "engine": "HAYATE",
+        "score": 4359,
+        "depth": 4
+      },
+      {
+        "u": "6i7h",
+        "engine": "ETAYAH",
+        "score": -5138,
+        "depth": 2
+      },
+      {
+        "u": "8h7h",
+        "engine": "HAYATE",
+        "score": 5579,
+        "depth": 3
+      },
+      {
+        "u": "8i7g",
+        "engine": "ETAYAH",
+        "score": -5782,
+        "depth": 2
+      },
+      {
+        "u": "7h7g",
+        "engine": "HAYATE",
+        "score": 6357,
+        "depth": 2
+      },
+      {
+        "u": "5i6i",
+        "engine": "ETAYAH",
+        "score": -29998,
+        "depth": 2
+      },
+      {
+        "u": "G*6h",
+        "engine": "HAYATE",
+        "score": 29999,
+        "depth": 1
+      }
+    ]
+  },
+  {
+    "game": 3,
+    "etayah": "white",
+    "winner": "HAYATE",
+    "reason": "mate",
+    "ply": 21,
+    "moves": [
+      "5i6h",
+      "6a7b",
+      "4i5h",
+      "1a1b",
+      "7i7h",
+      "2b1a",
+      "3i4h",
+      "4c4d",
+      "7g7f",
+      "5c5d",
+      "8h4d",
+      "3c3d",
+      "4d1a+",
+      "3a2b",
+      "1a2b",
+      "4a3b",
+      "2b3b",
+      "2a3c",
+      "3b3c",
+      "5a4a",
+      "G*4b"
+    ],
+    "log": [
+      {
+        "u": "5i6h",
+        "engine": "HAYATE",
+        "score": 31,
+        "depth": 5
+      },
+      {
+        "u": "6a7b",
+        "engine": "ETAYAH",
+        "score": -108,
+        "depth": 3
+      },
+      {
+        "u": "4i5h",
+        "engine": "HAYATE",
+        "score": 90,
+        "depth": 5
+      },
+      {
+        "u": "1a1b",
+        "engine": "ETAYAH",
+        "score": -158,
+        "depth": 3
+      },
+      {
+        "u": "7i7h",
+        "engine": "HAYATE",
+        "score": 123,
+        "depth": 5
+      },
+      {
+        "u": "2b1a",
+        "engine": "ETAYAH",
+        "score": -208,
+        "depth": 3
+      },
+      {
+        "u": "3i4h",
+        "engine": "HAYATE",
+        "score": 170,
+        "depth": 5
+      },
+      {
+        "u": "4c4d",
+        "engine": "ETAYAH",
+        "score": -257,
+        "depth": 3
+      },
+      {
+        "u": "7g7f",
+        "engine": "HAYATE",
+        "score": 224,
+        "depth": 5
+      },
+      {
+        "u": "5c5d",
+        "engine": "ETAYAH",
+        "score": -517,
+        "depth": 3
+      },
+      {
+        "u": "8h4d",
+        "engine": "HAYATE",
+        "score": 476,
+        "depth": 5
+      },
+      {
+        "u": "3c3d",
+        "engine": "ETAYAH",
+        "score": -2740,
+        "depth": 3
+      },
+      {
+        "u": "4d1a+",
+        "engine": "HAYATE",
+        "score": 3229,
+        "depth": 5
+      },
+      {
+        "u": "3a2b",
+        "engine": "ETAYAH",
+        "score": -3783,
+        "depth": 2
+      },
+      {
+        "u": "1a2b",
+        "engine": "HAYATE",
+        "score": 4620,
+        "depth": 4
+      },
+      {
+        "u": "4a3b",
+        "engine": "ETAYAH",
+        "score": -5177,
+        "depth": 2
+      },
+      {
+        "u": "2b3b",
+        "engine": "HAYATE",
+        "score": 5618,
+        "depth": 3
+      },
+      {
+        "u": "2a3c",
+        "engine": "ETAYAH",
+        "score": -5821,
+        "depth": 2
+      },
+      {
+        "u": "3b3c",
+        "engine": "HAYATE",
+        "score": 6396,
+        "depth": 2
+      },
+      {
+        "u": "5a4a",
+        "engine": "ETAYAH",
+        "score": -29998,
+        "depth": 2
+      },
+      {
+        "u": "G*4b",
+        "engine": "HAYATE",
+        "score": 29999,
+        "depth": 1
+      }
+    ]
+  }
+]
